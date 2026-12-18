@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q65VTHCPP9"></script>
+<script src="/assets/attrib.js" defer></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Q65VTHCPP9');
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';var n=h.indexOf('tel:')===0?'phone_click':/wa\.me|whatsapp/.test(h)?'whatsapp_click':h.indexOf('mailto:')===0?'email_click':/writereview/.test(h)?'review_click':null;if(n)gtag('event',n,{link_url:h});});</script>
 <title>اتصل بنا: اطلب عرض سعر لخدمات المرافق | JAFM قطر</title>
@@ -45,17 +46,19 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <section class="wrap block split">
  <div>
   <h2 id="quote">اطلب عرض سعر</h2>
-  <form class="form" id="qform" data-to="sales@jafmqatar.com">
-   <label>الاسم <span class="req">*</span><input name="name" required autocomplete="name"></label>
-   <label>الشركة<input name="company" autocomplete="organization"></label>
-   <div class="row2"><label>الهاتف<input name="phone" type="tel" autocomplete="tel"></label>
-   <label>البريد الإلكتروني<input name="email" type="email" autocomplete="email"></label></div>
-   <p class="hint" id="qhint">يرجى إدخال رقم هاتف أو عنوان بريد إلكتروني لنتمكن من التواصل معك.</p>
-   <label>الخدمة المطلوبة<select name="service"><option>التنظيف التجاري والسكني</option><option>تنظيف الواجهات الزجاجية</option><option>الخدمات المتخصصة</option><option>موظفو دعم المكاتب والضيافة</option><option>صيانة المباني والأنظمة الكهروميكانيكية</option><option>مكافحة الحشرات</option><option>عدة خدمات / إدارة متكاملة للمرافق</option></select></label>
-   <label>موقع المنشأة وتفاصيلها<textarea name="details" rows="5" placeholder="مثال: مبنى مكاتب من 3 طوابق في الخليج الغربي، تنظيف يومي، 6 أيام في الأسبوع"></textarea></label>
-   <label class="hp" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">اترك هذا الحقل فارغاً<input name="website" tabindex="-1" autocomplete="off"></label>
+  <form class="form" id="qform" data-recaptcha="" novalidate>
+   <p class="jobline"><b>تبحث عن وظيفة؟</b> أرسل سيرتك الذاتية إلى <a href="mailto:hr@jafmqatar.com">hr@jafmqatar.com</a>.</p>
+   <div class="row2"><label><span>الاسم <span class="req">*</span></span><input name="name" required autocomplete="name"></label>
+   <label><span>الشركة</span><input name="company" autocomplete="organization"></label></div>
+   <div class="row2"><label><span>البريد الإلكتروني للعمل <span class="req">*</span></span><input name="email" type="email" required autocomplete="email" dir="ltr"></label>
+   <label><span>رقم الهاتف <span class="req">*</span></span><input name="phone" type="tel" required autocomplete="tel" dir="ltr"></label></div>
+   <label><span>نوع الموقع</span><select name="site_type"><option value="" disabled selected>يرجى الاختيار</option><option value="office">مكاتب</option><option value="residential">مبنى سكني أو مجمّع سكني</option><option value="retail">محل تجاري أو مركز تسوّق</option><option value="education">مدرسة أو جامعة</option><option value="healthcare">مستشفى أو عيادة</option><option value="industrial">منشأة صناعية أو مستودع</option><option value="hotel">فندق</option><option value="other">غير ذلك</option></select></label>
+   <label><span>الرسالة <span class="req">*</span></span><textarea name="message" rows="5" required placeholder="مثال: مبنى مكاتب من 3 طوابق في الخليج الغربي، تنظيف يومي، 6 أيام في الأسبوع"></textarea></label>
+   <label class="hp" aria-hidden="true">اترك هذا الحقل فارغاً<input name="website" tabindex="-1" autocomplete="off"></label>
+   <input type="hidden" name="gclid"><input type="hidden" name="gbraid"><input type="hidden" name="wbraid"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="landing_page"><input type="hidden" name="referrer"><input type="hidden" name="first_visit"><input type="hidden" name="page_lang"><input type="hidden" name="page_url"><input type="hidden" name="captcha_token">
    <button class="btn" type="submit">إرسال الطلب</button>
    <p class="note">يصل طلبكم مباشرةً إلى فريق المبيعات لدينا.</p>
+   <p class="note priv">نستخدم بياناتكم فقط للرد على استفساركم.<br>هذا الموقع محميّ بخدمة reCAPTCHA، وتسري عليه <a href="https://policies.google.com/privacy?hl=ar" target="_blank" rel="noopener">سياسة الخصوصية</a> و<a href="https://policies.google.com/terms?hl=ar" target="_blank" rel="noopener">بنود الخدمة</a> من Google.</p>
   </form>
  </div>
  <aside class="side">
@@ -68,23 +71,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
    <li><svg class="ic" data-i="clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>ساعات العمل</b>من السبت إلى الخميس، 8:00 صباحًا – 5:00 مساءً<br>الجمعة: مغلق</div></li>
      <li><svg class="ic" data-i="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><div><b>تعاملت معنا؟</b><a href="https://search.google.com/local/writereview?placeid=ChIJve9qDhDbRT4R0Hzw4pO3MMA" target="_blank" rel="noopener">قيّمنا على Google</a></div></li>
   </ul></div>
-  <div class="box jobs"><b>تبحث عن وظيفة؟</b> أرسل سيرتك الذاتية إلى <a href="mailto:hr@jafmqatar.com">hr@jafmqatar.com</a>.</div>
   <div class="map"><iframe title="موقع JAFM، السد، الدوحة" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
     src="https://www.google.com/maps?q=JAFM+Al+Bustaan+Center+Al+Sadd+Doha&output=embed"></iframe></div>
  </aside>
 </section>
-<script>
-(function(){var f=document.getElementById('qform'),url="https://script.google.com/macros/s/AKfycbwD_Gl-sv3YQXs2-TtXbjzy97QrYJOHddmwgxu4y0O6pqNOBk5j-_ysjrDECmMHUm2x/exec";
-f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);
-if(d.get('website'))return;
-var h=document.getElementById('qhint');if(!String(d.get('phone')||'').trim()&&!String(d.get('email')||'').trim()){h.classList.add('err');f.phone.focus();return;}h.classList.remove('err');
-if(!url){var b='Name: '+d.get('name')+'\nCompany: '+d.get('company')+'\nPhone: '+d.get('phone')+'\nEmail: '+d.get('email')+'\nService: '+d.get('service')+'\n\n'+d.get('details');
-location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent('Quotation request: '+d.get('service'))+'&body='+encodeURIComponent(b);return;}
-var btn=f.querySelector('button'),msg=f.querySelector('.note');btn.disabled=true;btn.textContent='جارٍ الإرسال…';
-fetch(url,{method:'POST',mode:'no-cors',body:new URLSearchParams(d)}).then(function(){if(window.gtag)gtag('event','generate_lead',{form_name:'quote'});
-f.innerHTML='<div class="sent"><h3>شكرًا لك، لقد استلمنا طلبك.</h3><p>سيتواصل معك فريق المبيعات قريبًا. للأمور العاجلة، اتصل على <a href="tel:+97444441416">+974 4444 1416</a>.</p></div>';})
-.catch(function(){btn.disabled=false;btn.textContent='إرسال الطلب';msg.innerHTML='عذرًا، تعذّر إرسال الطلب. يرجى الاتصال على <a href="tel:+97444441416">+974 4444 1416</a> أو مراسلتنا على <a href="mailto:sales@jafmqatar.com">sales@jafmqatar.com</a>.';});});})();
-</script>
+<script src="../../assets/enquiry.js" defer></script>
 </main>
 <section class="cta">
  <div class="wrap cta-in">

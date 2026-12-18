@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q65VTHCPP9"></script>
+<script src="/assets/attrib.js" defer></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Q65VTHCPP9');
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';var n=h.indexOf('tel:')===0?'phone_click':/wa\.me|whatsapp/.test(h)?'whatsapp_click':h.indexOf('mailto:')===0?'email_click':/writereview/.test(h)?'review_click':null;if(n)gtag('event',n,{link_url:h});});</script>
 <title>Contact Us: Request a Facility Services Quote | JAFM Qatar</title>
@@ -43,17 +44,19 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <section class="wrap block split">
  <div>
   <h2 id="quote">Request a quotation</h2>
-  <form class="form" id="qform" data-to="sales@jafmqatar.com">
-   <label>Your name <span class="req">*</span><input name="name" required autocomplete="name"></label>
-   <label>Company<input name="company" autocomplete="organization"></label>
-   <div class="row2"><label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
-   <label>Email<input name="email" type="email" autocomplete="email"></label></div>
-   <p class="hint" id="qhint">Please give a phone number or an email address, so we can reach you.</p>
-   <label>Service needed<select name="service"><option>Commercial & Residential Cleaning</option><option>Glass & Facade Cleaning</option><option>Specialist Services</option><option>Office Support & Hospitality Staff</option><option>Building &amp; MEP Maintenance</option><option>Pest Control</option><option>Several services / full facility management</option></select></label>
-   <label>Site location and details<textarea name="details" rows="5" placeholder="e.g. 3-floor office building in West Bay, daily cleaning, 6 days a week"></textarea></label>
-   <label class="hp" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
-   <button class="btn" type="submit">Send request</button>
-   <p class="note">Your request goes straight to our sales team.</p>
+  <form class="form" id="qform" data-recaptcha="" novalidate>
+   <p class="jobline"><b>Looking for a job?</b> Email your CV to <a href="mailto:hr@jafmqatar.com">hr@jafmqatar.com</a>.</p>
+   <div class="row2"><label><span>Your name <span class="req">*</span></span><input name="name" required autocomplete="name"></label>
+   <label><span>Company</span><input name="company" autocomplete="organization"></label></div>
+   <div class="row2"><label><span>Work email <span class="req">*</span></span><input name="email" type="email" required autocomplete="email" dir="ltr"></label>
+   <label><span>Phone <span class="req">*</span></span><input name="phone" type="tel" required autocomplete="tel" dir="ltr"></label></div>
+   <label><span>Site type</span><select name="site_type"><option value="" disabled selected>Please choose</option><option value="office">Office</option><option value="residential">Residential building or compound</option><option value="retail">Retail or mall</option><option value="education">School or university</option><option value="healthcare">Hospital or clinic</option><option value="industrial">Industrial or warehouse</option><option value="hotel">Hotel</option><option value="other">Other</option></select></label>
+   <label><span>Message <span class="req">*</span></span><textarea name="message" rows="5" required placeholder="e.g. 3-floor office building in West Bay, daily cleaning, 6 days a week"></textarea></label>
+   <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+   <input type="hidden" name="gclid"><input type="hidden" name="gbraid"><input type="hidden" name="wbraid"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="landing_page"><input type="hidden" name="referrer"><input type="hidden" name="first_visit"><input type="hidden" name="page_lang"><input type="hidden" name="page_url"><input type="hidden" name="captcha_token">
+   <button class="btn" type="submit">Send enquiry</button>
+   <p class="note">Your enquiry goes straight to our sales team.</p>
+   <p class="note priv">We use your details only to reply to your enquiry.<br>This site is protected by reCAPTCHA, and the Google <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms of Service</a> apply.</p>
   </form>
  </div>
  <aside class="side">
@@ -66,23 +69,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
    <li><svg class="ic" data-i="clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Working hours</b>Saturday to Thursday, 8:00 AM – 5:00 PM<br>Friday: closed</div></li>
      <li><svg class="ic" data-i="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><div><b>Worked with us?</b><a href="https://search.google.com/local/writereview?placeid=ChIJve9qDhDbRT4R0Hzw4pO3MMA" target="_blank" rel="noopener">Review us on Google</a></div></li>
   </ul></div>
-  <div class="box jobs"><b>Looking for a job?</b> Send your CV to <a href="mailto:hr@jafmqatar.com">hr@jafmqatar.com</a>.</div>
   <div class="map"><iframe title="JAFM location, Al Sadd, Doha" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
     src="https://www.google.com/maps?q=JAFM+Al+Bustaan+Center+Al+Sadd+Doha&output=embed"></iframe></div>
  </aside>
 </section>
-<script>
-(function(){var f=document.getElementById('qform'),url="https://script.google.com/macros/s/AKfycbwD_Gl-sv3YQXs2-TtXbjzy97QrYJOHddmwgxu4y0O6pqNOBk5j-_ysjrDECmMHUm2x/exec";
-f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);
-if(d.get('website'))return;
-var h=document.getElementById('qhint');if(!String(d.get('phone')||'').trim()&&!String(d.get('email')||'').trim()){h.classList.add('err');f.phone.focus();return;}h.classList.remove('err');
-if(!url){var b='Name: '+d.get('name')+'\nCompany: '+d.get('company')+'\nPhone: '+d.get('phone')+'\nEmail: '+d.get('email')+'\nService: '+d.get('service')+'\n\n'+d.get('details');
-location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent('Quotation request: '+d.get('service'))+'&body='+encodeURIComponent(b);return;}
-var btn=f.querySelector('button'),msg=f.querySelector('.note');btn.disabled=true;btn.textContent='Sending…';
-fetch(url,{method:'POST',mode:'no-cors',body:new URLSearchParams(d)}).then(function(){if(window.gtag)gtag('event','generate_lead',{form_name:'quote'});
-f.innerHTML='<div class="sent"><h3>Thank you, we have received your request.</h3><p>Our sales team will contact you shortly. For anything urgent, call <a href="tel:+97444441416">+974 4444 1416</a>.</p></div>';})
-.catch(function(){btn.disabled=false;btn.textContent='Send request';msg.innerHTML='Sorry, the request could not be sent. Please call <a href="tel:+97444441416">+974 4444 1416</a> or email <a href="mailto:sales@jafmqatar.com">sales@jafmqatar.com</a>.';});});})();
-</script>
+<script src="../assets/enquiry.js" defer></script>
 </main>
 <section class="cta">
  <div class="wrap cta-in">
