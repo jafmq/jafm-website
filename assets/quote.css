@@ -1,0 +1,59 @@
+/* Quote form at the top of the service pages (EN + AR). Markup comes from quote.js. */
+.phead.has-q{padding-bottom:clamp(32px,4vw,56px)}
+.phead.has-q>.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);grid-template-rows:auto 1fr;column-gap:clamp(32px,5vw,72px);align-items:start}
+.phead.has-q h1{font-size:clamp(2.1rem,3.7vw,3.1rem)}
+.qhead{grid-column:1;grid-row:1}
+.qslot{display:contents}
+.qcard{grid-column:2;grid-row:1/span 2;background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:22px 24px 20px;scroll-margin-top:92px}
+.qtitle{font-size:1.4rem;font-weight:800;letter-spacing:-.02em;line-height:1.2;margin:0;color:var(--ink)}
+.qsub{margin:2px 0 0;color:var(--grey);font-size:.97rem;line-height:1.5}
+.qform{display:grid;gap:10px;margin:0}
+.qform .jobline{margin:0 0 2px;font-size:.84rem;line-height:1.5;color:var(--mute);white-space:nowrap}
+.qrow{display:block}
+.qform .q2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qf{display:block;background:#fff;border:1px solid #c3c8cd;border-radius:12px;padding:7px 13px 5px;cursor:text}
+.qf span{display:block;font-size:.8rem;font-weight:600;line-height:1.35;color:var(--grey)}
+.qf input,.qf textarea{display:block;width:100%;border:0;padding:0;margin:0;background:none;font-family:inherit;font-size:16px;line-height:1.45;color:var(--ink);min-height:25px;outline:0;resize:none}
+.qf ::placeholder{color:#767c83;opacity:1}
+.qf:focus-within{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
+.qbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:2px}
+.qbtns .btn{justify-content:center;padding:0 12px;min-height:50px;white-space:nowrap;box-shadow:none}
+.phead .qwa,.phead .qwa:hover{background:#25d366;color:#06301a;text-decoration:none}
+.phead .qwa:hover{background:#1fbd5a}
+.qwa .ic{width:21px;height:21px}
+.qform .note{font-size:.76rem;line-height:1.5}
+.qform .note:empty,.qform .fine{display:none}
+.qform.on .fine{display:block}
+.qform .status{font-size:.9rem;color:var(--ink)}
+.qcard .sent{border:0;padding:12px 0}
+.qmore{grid-column:1;grid-row:2;align-self:end;list-style:none;margin:0;padding:0;color:var(--grey)}
+.qmore li{display:flex;gap:12px;padding:6px 0;line-height:1.55}
+.qmore .ic{color:var(--red);margin-top:3px}
+.phead .qmore a{font-weight:700;text-decoration:none;white-space:nowrap}
+.wa-float{transition:transform .2s,opacity .2s,visibility .2s}
+.q-seen .wa-float{opacity:0;visibility:hidden}
+[dir=rtl] .qf input[dir=ltr]{text-align:right}
+@media (max-width:1000px){
+  .phead.has-q>.wrap{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+  .qcard,.qhead,.qmore{grid-column:1;grid-row:auto}
+  .qcard{margin-top:6px;max-width:640px}
+  .qmore{margin-top:16px}
+}
+@media (max-width:600px){
+  .crumbs{padding-top:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .phead.has-q{padding-top:12px;padding-bottom:24px}
+  .phead.has-q .ic.big{display:none}
+  .phead.has-q .eyebrow{font-size:.86rem;margin-bottom:.3em}
+  .phead.has-q h1{font-size:1.65rem;line-height:1.16;margin-bottom:.45em;max-width:none}
+  .qhead{display:contents}
+  .phead.has-q .lead{order:2;font-size:1rem;margin-top:16px}
+  .qcard{order:1;padding:13px 14px 14px;margin-top:0;border-radius:18px}
+  .qtitle{font-size:1.18rem}
+  .qsub{font-size:.9rem;margin:0}
+  .qform{gap:8px}
+  .qform .jobline{font-size:.79rem}
+  .qform .q2,.qbtns{gap:8px}
+  .qf{padding:5px 11px 4px}
+  .qf span{font-size:.76rem}
+  .qmore{order:3;margin-top:12px;font-size:.95rem}
+}

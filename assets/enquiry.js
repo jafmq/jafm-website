@@ -1,4 +1,4 @@
-/* JAFM enquiry form (Contact page, EN + AR).
+/* JAFM enquiry form (Contact page and, through quote.js, the service pages; EN + AR).
    Sends to the "JAFM website form" Apps Script, which posts to the sales Google Chat space. */
 (function () {
   var f = document.getElementById('qform');
@@ -17,11 +17,17 @@
   };
   var btn = f.querySelector('button[type=submit]'), note = f.querySelector('.note');
 
-  if (SITE_KEY) {
+  var LAZY = f.hasAttribute('data-lazy'), asked = false;
+  function loadCaptcha() {
+    if (!SITE_KEY || asked) return;
+    asked = true;
     var s = document.createElement('script');
     s.src = 'https://www.google.com/recaptcha/api.js?render=' + encodeURIComponent(SITE_KEY);
     s.async = true; document.head.appendChild(s);
   }
+  /* Service pages: fetch reCAPTCHA only when somebody starts on the form, so the page stays fast. */
+  if (LAZY) ['focusin', 'pointerdown'].forEach(function (n) { f.addEventListener(n, loadCaptcha); });
+  else loadCaptcha();
 
   function attr() {
     try { var m = document.cookie.match(/(?:^|; )jafm_attr=([^;]*)/); return m ? JSON.parse(decodeURIComponent(m[1])) : {}; }
@@ -45,16 +51,20 @@
       fetch(URL_, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(d) })
         .then(function () {
           if (window.gtag) gtag('event', 'generate_lead', {
-            form_name: 'enquiry', site_type: d.get('site_type') || ''
+            form_name: f.getAttribute('data-form') || 'enquiry', site_type: d.get('site_type') || '', service: d.get('service') || ''
           });
           f.innerHTML = T.thanks;
         })
         .catch(function () { btn.disabled = false; btn.textContent = T.send; note.innerHTML = T.fail; });
     }
-    if (SITE_KEY && window.grecaptcha && grecaptcha.ready) {
-      grecaptcha.ready(function () {
-        grecaptcha.execute(SITE_KEY, { action: 'enquiry' }).then(send, function () { send(''); });
-      });
-    } else { send(''); }
+    function go(tries) {
+      if (SITE_KEY && window.grecaptcha && grecaptcha.ready) {
+        grecaptcha.ready(function () {
+          grecaptcha.execute(SITE_KEY, { action: 'enquiry' }).then(send, function () { send(''); });
+        });
+      } else if (LAZY && tries > 0) { loadCaptcha(); setTimeout(function () { go(tries - 1); }, 250); } /* up to 4 seconds */
+      else { send(''); }
+    }
+    go(16);
   });
 })();
